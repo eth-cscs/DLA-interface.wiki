@@ -1,1 +1,1 @@
-Welcome to the DLA-interface wiki!
+This is the entry wiki page.
