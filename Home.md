@@ -12,7 +12,7 @@ The goal of this project is to provide a modern and efficient distributed linear
 
 As part of Prace-6IP project, DLA interface will improve the routines to compute the eigenvalue and eigenvectors by adding the NLAFET and the ChASE eigenvalue solver11 to the library to give access to eigenvalue solvers optimized for distributed multi-GPUs clusters. In addition, will improve some of the key kernels of the ChASE library (e.g. skinny QR decomposition), and extend its support to generalized Hermitian eigen-problems without the necessity of Cholesky factorization, and include partial SVD computations.
 
-## Project Documentation
+## Documentation
 
 Documentation is divided into four parts:
 1. [Installation](https://github.com/eth-cscs/DLA-interface/wiki/Installation)
