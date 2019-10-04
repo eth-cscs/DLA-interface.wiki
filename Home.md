@@ -11,3 +11,12 @@ Development of the Distributed Linear Algebra (DLA) interface started during the
 The goal of this project is to provide a modern and efficient distributed linear algebra package based on [HPX](https://github.com/STEllAR-GROUP/hpx), that can replace ScaLAPACK in scientific applications, and help the developers of scientific applications in the process of adopting modern, performance portable, and distributed linear algebra libraries. Since independent tasks can be executed easily in parallel, libraries built on task-based run-time can improve significantly the parallel efficiency of single function calls, and solve the fork-join mechanism issue of ScaLAPACK. In general task-based run-times simplifies the scheduling of small non-parallelizable independent tasks on different cores, that in general are executed sequentially.
 
 As part of Prace-6IP project, DLA interface will improve the routines to compute the eigenvalue and eigenvectors by adding the NLAFET and the ChASE eigenvalue solver11 to the library to give access to eigenvalue solvers optimized for distributed multi-GPUs clusters. In addition, will improve some of the key kernels of the ChASE library (e.g. skinny QR decomposition), and extend its support to generalized Hermitian eigen-problems without the necessity of Cholesky factorization, and include partial SVD computations.
+
+## Project Documentation
+
+Documentation is divided into four parts:
+1. Installation
+2. Users Guide
+3. Developers Guide
+4. Examples 
+
