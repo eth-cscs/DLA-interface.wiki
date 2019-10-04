@@ -15,8 +15,8 @@ As part of Prace-6IP project, DLA interface will improve the routines to compute
 ## Project Documentation
 
 Documentation is divided into four parts:
-1. Installation
-2. Users Guide
+1. [Installation](https://github.com/eth-cscs/DLA-interface/wiki/Installation)
+2. 
 3. Developers Guide
 4. Examples 
 
