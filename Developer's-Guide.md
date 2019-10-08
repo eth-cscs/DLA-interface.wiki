@@ -263,7 +263,7 @@ declaration. For instance, in the example it would have been possible to have ju
 
 ## Formatting
 
-Use the provided clang-format style to format `.h`, `.hpp`, `.ipp` and `.cpp` files.
+Use the provided [CLang-Format Style](https://clang.llvm.org/docs/ClangFormatStyleOptions.html) to format `.h`, `.hpp`, `.ipp` and `.cpp` files.
 
 ### Line Length
 
