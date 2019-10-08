@@ -1,6 +1,8 @@
 # Coding Style
 
-Code structure and it's maintenance follows directions in this Developer's Guide.
+Code structure and it's maintenance do follow directions formatted in this Developer's Guide. DLA-Interface developer should stick to this recommendations. 
+
+Inline comments must be written strictly in Doxygen format
 
 ## Code structure
 
