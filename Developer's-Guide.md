@@ -1,3 +1,7 @@
+# Doxygen documentation of DLA-Interface project
+
+[Link](https://github.com/eth-cscs/DLA-interface/doc/doxygen/html/index.html) to Doxygen documentation page.
+
 # Coding Style
 
 Code structure and it's maintenance do follow directions formatted in this Developer's Guide. DLA-Interface developer should stick to this recommendations. 
