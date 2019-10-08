@@ -2,7 +2,7 @@
 
 Code structure and it's maintenance do follow directions formatted in this Developer's Guide. DLA-Interface developer should stick to this recommendations. 
 
-Inline comments must be written strictly in Doxygen format
+Inline comments must be written strictly in [Doxygen format](https://github.com/eth-cscs/DLA-interface/wiki/Developer's-Guide#doxygen).
 
 ## Code structure
 
