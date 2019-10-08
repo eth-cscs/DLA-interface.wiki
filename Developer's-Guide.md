@@ -1,5 +1,11 @@
 # Coding Style
 
+Code structure and it's maintenance follows directions in this Developer's Guide.
+
+## Code structure
+
+Graphical representation of [Code-Structure](https://github.com/eth-cscs/DLA-Future/blob/master/misc/code.pdf) is followed by the coding rules bellow
+
 ## Files
 
 Each file should start with the header containing the license information provided in HEADER.
