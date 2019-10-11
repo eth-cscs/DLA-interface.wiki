@@ -2,7 +2,8 @@
 
 ## Content
 
-Documentation is divided into five parts:
+Documentation is divided into five main parts:
+
 * [Introduction](https://github.com/eth-cscs/DLA-interface/wiki/Introduction)
 * [Installation](https://github.com/eth-cscs/DLA-interface/wiki/Installation)
 * [User's Guide](https://github.com/eth-cscs/DLA-interface/wiki/User's-Guide)
