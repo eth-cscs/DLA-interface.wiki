@@ -1,6 +1,6 @@
 
 
-## Documentation
+## Content
 
 Documentation is divided into four parts:
 1. [Introduction](https://github.com/eth-cscs/DLA-interface/wiki/Introduction)
